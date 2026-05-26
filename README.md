@@ -6,6 +6,17 @@ Skills: Backend development. <img width="57" height="28" alt="image" src="https:
 
 
 I write clean, efficient code and constantly work on improving my projects. Open to new ideas and always ready to take on challenging tasks.
+MY PROJECT:
 
-<img width="2555" height="1359" alt="image" src="https://github.com/user-attachments/assets/2eb82cc6-1013-4e4d-ae6b-0e1766919c1c" />
+
+
+
+
+
+
+
+
+
+<img width="1280" height="555" alt="image" src="https://github.com/user-attachments/assets/a1e9da36-1db0-4968-a931-3a9b12fc500d" />
+
 
