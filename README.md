@@ -23,7 +23,7 @@
 
 <p>
   <a href="https://www.youtube.com/watch?v=mlBI70nuDms&amp;list=RDmlBI70nuDms&amp;start_radio=1" target="_blank">
-    <img src="./assets/spotify-card.svg" alt="lizzard on youtube&gt;3))" />
+    <img src="./assets/spotify-card-v2.png" width="400" alt="lizzard on youtube&gt;3))" />
   </a>
 </p>
 
