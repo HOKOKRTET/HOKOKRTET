@@ -7,7 +7,7 @@
 **Fayosa** (`HOKOKRTET`) — `Java` · `Luau` · `JavaScript` · `Python` <img width="57" height="28" alt="badge" src="https://github.com/user-attachments/assets/a91cb86d-3e2e-4b06-bef2-e562425f74eb" />
 
 - **DDNet** — custom client (KRX / Rockstar level) & custom server engine with packet limiter and shop
-- **Minecraft** — Bukkit / Paper plugins, proxies, mods
+- **Minecraft** — Bukkit / Paper plugins, proxies, mods (**GastWorld** main · past: **Hydra**, **SwiftWorld**)
 - **Roblox** — Luau exploits & Roblox Studio systems
 - **Web** — backend & frontend
 
@@ -18,6 +18,20 @@
 ---
 
 ### Projects
+
+<p align="center"><b>GastWorld</b> (main)</p>
+<div align="center">
+  <img width="1280" alt="GastWorld" src="./assets/gastworld.jpg" />
+</div>
+
+<br />
+
+<p align="center"><b>SwiftWorld</b> (old)</p>
+<div align="center">
+  <img width="1280" alt="SwiftWorld" src="./assets/swiftworld.jpg" />
+</div>
+
+<br />
 
 <div align="center">
   <img width="1280" height="555" alt="Project" src="https://github.com/user-attachments/assets/a1e9da36-1db0-4968-a931-3a9b12fc500d" />
