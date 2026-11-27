@@ -17,8 +17,8 @@
 
 <p>
   <b>I ❤️</b><br />
-  <img src="./assets/icon-gemini.svg" width="48" height="48" alt="Gemini" />
-  <img src="./assets/icon-claude.svg" width="48" height="48" alt="Claude" />
+  <img src="./assets/icon-gemini.png" width="48" height="48" alt="Gemini" />
+  <img src="./assets/icon-claude.png" width="48" height="48" alt="Claude" />
 </p>
 
 ---
