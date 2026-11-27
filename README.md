@@ -15,6 +15,12 @@
   <img src="https://skillicons.dev/icons?i=java,lua,js,py,html,css,nodejs,git,linux,idea,vscode" />
 </p>
 
+<p>
+  <b>I ❤️</b>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+</p>
+
 ---
 
 ### Projects
