@@ -4,7 +4,7 @@
 
 <br />
 
-**Fayosa** (`HOKOKRTET`) — `Java` · `Luau` · `JavaScript` · `Python` <img width="57" height="28" alt="badge" src="https://github.com/user-attachments/assets/a91cb86d-3e2e-4b06-bef2-e562425f74eb" />
+**Fayosa** (`HOKOKRTET`) — `Java` · `Luau` · `JavaScript` · `Python`
 
 - **DDNet** — custom client (KRX / Rockstar level) & custom server engine with packet limiter and shop
 - **Minecraft** — Bukkit / Paper plugins, proxies, mods (**GastWorld** main · past: **Hydra**, **SwiftWorld**)
@@ -12,7 +12,7 @@
 - **Web** — backend & frontend (auto-donate store built from scratch)
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,nodejs,git,linux,idea,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,lua,js,py,html,css,nodejs,git,linux,idea,vscode" />
 </p>
 
 ---
