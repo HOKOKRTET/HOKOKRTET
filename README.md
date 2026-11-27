@@ -25,6 +25,13 @@
 
 ### Projects
 
+<p align="center"><b>ArgonClient</b> (custom DDNet client)</p>
+<div align="center">
+  <img width="1280" alt="ArgonClient" src="./assets/argon-menu.png" />
+</div>
+
+<br />
+
 <p align="center"><b>Auto-Donate Store</b> (backend & frontend from scratch)</p>
 <div align="center">
   <img width="1280" alt="Auto-Donate Store" src="./assets/autodonate.jpg" />
