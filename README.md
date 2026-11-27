@@ -16,9 +16,9 @@
 </p>
 
 <p>
-  <b>I ❤️</b>
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <b>I ❤️</b><br />
+  <img src="./assets/icon-gemini.svg" width="48" height="48" alt="Gemini" />
+  <img src="./assets/icon-claude.svg" width="48" height="48" alt="Claude" />
 </p>
 
 ---
