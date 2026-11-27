@@ -21,6 +21,12 @@
   <img src="./assets/icon-claude-v2.png" width="48" height="48" alt="Claude" />
 </p>
 
+<p>
+  <a href="https://www.youtube.com/watch?v=mlBI70nuDms&amp;list=RDmlBI70nuDms&amp;start_radio=1" target="_blank">
+    <img src="./assets/spotify-card.svg" alt="lizzard on youtube&gt;3))" />
+  </a>
+</p>
+
 ---
 
 ### Projects
