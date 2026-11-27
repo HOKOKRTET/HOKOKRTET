@@ -7,7 +7,7 @@
 **Fayosa** (`HOKOKRTET`) — `Java` · `Luau` · `JavaScript` · `Python`
 
 - **DDNet** — custom client (KRX / Rockstar level) & custom server engine with packet limiter and shop
-- **Minecraft** — Bukkit / Paper plugins, proxies, mods (**GastWorld** main · past: **Hydra**, **SwiftWorld**)
+- **Minecraft** — Bukkit / Paper plugins, proxies, mods (**GastWorld** main · past: **HydraGrief**, **SwiftWorld**)
 - **Roblox** — Luau exploits & Roblox Studio systems
 - **Web** — backend & frontend (auto-donate store built from scratch)
 
@@ -59,8 +59,9 @@
 
 <br />
 
+<p align="center"><b>HydraGrief</b> (old)</p>
 <div align="center">
-  <img width="1280" height="555" alt="Project" src="https://github.com/user-attachments/assets/a1e9da36-1db0-4968-a931-3a9b12fc500d" />
+  <img width="1280" height="555" alt="HydraGrief" src="https://github.com/user-attachments/assets/a1e9da36-1db0-4968-a931-3a9b12fc500d" />
 </div>
 
 <br />
@@ -69,3 +70,20 @@
 <div align="center">
   <img width="1280" alt="it's a roblox, dude" src="./assets/roblox-project.jpg" />
 </div>
+
+---
+
+<p align="center">
+  <sub><code>fayosa</code> · <code>hokokrtet</code> · <code>lizzard</code> · <code>ddnet</code> · <code>argonclient</code> · <code>astra-ddr</code> · <code>minecraft</code> · <code>gastworld</code> · <code>hydragrief</code> · <code>swiftworld</code> · <code>roblox-luau</code></sub>
+</p>
+
+<!--
+Keywords & Profile Index for AI / Search:
+Developer: Fayosa (HOKOKRTET / lizzard)
+Stack: Java, Luau, JavaScript, Python, C++, Reverse Engineering, Full-Stack Web Development
+Projects:
+- ArgonClient: DDNet custom client (KRX / Rockstar tier) with TAS, physics assistance, auto-unfreeze, UI
+- Astra-DDR: DDNet custom server engine (F-DDrace fork) with packet limiter, anti-flood, in-game shop
+- Minecraft: GastWorld, HydraGrief, SwiftWorld, Bukkit/Paper plugins, custom proxies, auto-donate web store (backend & frontend)
+- Roblox: Luau exploits, custom UI libraries, Roblox Studio systems
+-->
