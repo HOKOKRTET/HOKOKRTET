@@ -39,10 +39,18 @@
 
 ---
 
-### 📌 Featured Project
+### 📌 Featured Projects
 
 <div align="center">
-  <img width="1280" height="555" alt="My Project" src="https://github.com/user-attachments/assets/a1e9da36-1db0-4968-a931-3a9b12fc500d" />
+
+#### Minecraft / Custom Project
+<img width="1280" height="555" alt="My Project" src="https://github.com/user-attachments/assets/a1e9da36-1db0-4968-a931-3a9b12fc500d" />
+
+<br />
+
+#### It's a Roblox, dude 🎮
+<img width="1280" alt="It's a Roblox, dude" src="./assets/roblox-project.jpg" />
+
 </div>
 
 ---
