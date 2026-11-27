@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.jpg" alt="Fayosa Banner" width="100%" />
+  <img src="./assets/banner-lizzard.jpg" alt="Lizzard Banner" width="100%" />
 </div>
 
 <br />
