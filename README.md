@@ -9,7 +9,7 @@
 - **DDNet** — custom client (KRX / Rockstar level) & custom server engine with packet limiter and shop
 - **Minecraft** — Bukkit / Paper plugins, proxies, mods (**GastWorld** main · past: **Hydra**, **SwiftWorld**)
 - **Roblox** — Luau exploits & Roblox Studio systems
-- **Web** — backend & frontend
+- **Web** — backend & frontend (auto-donate store built from scratch)
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,py,js,html,css,nodejs,git,linux,idea,vscode" />
@@ -18,6 +18,13 @@
 ---
 
 ### Projects
+
+<p align="center"><b>Auto-Donate Store</b> (backend & frontend from scratch)</p>
+<div align="center">
+  <img width="1280" alt="Auto-Donate Store" src="./assets/autodonate.jpg" />
+</div>
+
+<br />
 
 <p align="center"><b>GastWorld</b> (main)</p>
 <div align="center">
