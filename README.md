@@ -47,7 +47,7 @@
 
 <p align="center"><b>GastWorld</b> (main)</p>
 <div align="center">
-  <img width="1280" alt="GastWorld" src="./assets/gastworld-v2.jpg" />
+  <img width="1280" alt="GastWorld" src="./assets/gastworld-v3.jpg" />
 </div>
 
 <br />
